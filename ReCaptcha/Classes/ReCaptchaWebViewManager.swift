@@ -8,6 +8,7 @@
 
 import Foundation
 import WebKit
+import UIKit
 
 
 /** Handles comunications with the webview containing the ReCaptcha challenge.
